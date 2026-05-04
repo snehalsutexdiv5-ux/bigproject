@@ -1,15 +1,7 @@
 {
-  "name": "skillxchange",
-  "version": "1.0.0",
-  "description": "Skill Swap Platform",
-  "scripts": {
-    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
-    "backend": "cd backend && npm run dev",
-    "frontend": "cd frontend && npm run dev",
-    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
-    "seed": "cd backend && node seed.js"
-  },
-  "devDependencies": {
-    "concurrently": "^8.2.2"
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.4",
+    "lucide-react": "^1.14.0",
+    "tailwindcss": "^4.2.4"
   }
 }
